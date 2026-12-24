@@ -167,7 +167,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     transition: background-color 0.2s;
   }
   .dot.active {
-    background-color: #e0e0e0;
+    background-color: #0dcaf0;
   }
 </style>
 </head>
