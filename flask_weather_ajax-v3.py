@@ -166,7 +166,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     transition: background-color 0.2s;
   }
   .dot.active {
-    background-color: #e0e0e0;
+    background-color: #ffc107;
   }
   .location-footer {
     text-align: center;
